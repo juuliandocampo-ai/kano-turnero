@@ -1,4 +1,4 @@
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000/api/bookings';
+const API_BASE_URL = import.meta.env.VITE_API_URL || '[https://kano-turnero.onrender.com](https://kano-turnero.onrender.com)';
 
 export interface TimeSlot {
   start: string;
