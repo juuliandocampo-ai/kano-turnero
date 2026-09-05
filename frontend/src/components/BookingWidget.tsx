@@ -161,7 +161,7 @@ export default function BookingWidget() {
             </p>
             <div className="bg-white/90 p-3.5 rounded-lg border border-kano-card/80 space-y-1 font-mono text-[11px] text-kano-blue-dark">
               <p><strong>CBU:</strong> 0070371830004022190283</p>
-              <p><strong>ALIAS:</strong> kanobienestar</p>
+              <p><strong>ALIAS:</strong> bienestarkano</p>
               <p><strong>BANCO:</strong> Galicia</p>
               <p><strong>TITULAR:</strong> Karina Elizabeth Chamorro</p>
             </div>
@@ -195,8 +195,8 @@ export default function BookingWidget() {
                 type="button"
                 onClick={() => { setServicio('Masajes'); setSelectedSlot(null); }}
                 className={`p-6 rounded-2xl border text-left transition-all duration-300 ease-in-out hover:-translate-y-0.5 ${servicio === 'Masajes'
-                    ? 'bg-kano-card border-kano-lavender ring-1 ring-kano-lavender shadow-sm'
-                    : 'border-kano-blue-light/20 bg-white/50 hover:bg-kano-card/30 hover:border-kano-blue-light/40'
+                  ? 'bg-kano-card border-kano-lavender ring-1 ring-kano-lavender shadow-sm'
+                  : 'border-kano-blue-light/20 bg-white/50 hover:bg-kano-card/30 hover:border-kano-blue-light/40'
                   }`}
               >
                 <div className="flex justify-between items-center">
@@ -213,8 +213,8 @@ export default function BookingWidget() {
                 type="button"
                 onClick={() => { setServicio('Reiki'); setSelectedSlot(null); }}
                 className={`p-6 rounded-2xl border text-left transition-all duration-300 ease-in-out hover:-translate-y-0.5 ${servicio === 'Reiki'
-                    ? 'bg-kano-card border-kano-lavender ring-1 ring-kano-lavender shadow-sm'
-                    : 'border-kano-blue-light/20 bg-white/50 hover:bg-kano-card/30 hover:border-kano-blue-light/40'
+                  ? 'bg-kano-card border-kano-lavender ring-1 ring-kano-lavender shadow-sm'
+                  : 'border-kano-blue-light/20 bg-white/50 hover:bg-kano-card/30 hover:border-kano-blue-light/40'
                   }`}
               >
                 <div className="flex justify-between items-center">
@@ -231,8 +231,8 @@ export default function BookingWidget() {
                 type="button"
                 onClick={() => { setServicio('Sesión conjunta'); setSelectedSlot(null); }}
                 className={`p-6 rounded-2xl border text-left transition-all duration-300 ease-in-out hover:-translate-y-0.5 ${servicio === 'Sesión conjunta'
-                    ? 'bg-kano-card border-kano-lavender ring-1 ring-kano-lavender shadow-sm'
-                    : 'border-kano-blue-light/20 bg-white/50 hover:bg-kano-card/30 hover:border-kano-blue-light/40'
+                  ? 'bg-kano-card border-kano-lavender ring-1 ring-kano-lavender shadow-sm'
+                  : 'border-kano-blue-light/20 bg-white/50 hover:bg-kano-card/30 hover:border-kano-blue-light/40'
                   }`}
               >
                 <div className="flex justify-between items-center">
@@ -295,8 +295,8 @@ export default function BookingWidget() {
                         type="button"
                         onClick={() => setSelectedSlot(slot)}
                         className={`py-3 px-4 rounded-xl text-sm font-semibold border transition-all duration-200 ${isSelected
-                            ? 'bg-kano-lavender text-kano-blue-dark font-bold border-kano-lavender shadow-md'
-                            : 'bg-white/60 text-kano-blue-dark border-kano-blue-light/20 hover:border-kano-lavender hover:bg-kano-lavender/20'
+                          ? 'bg-kano-lavender text-kano-blue-dark font-bold border-kano-lavender shadow-md'
+                          : 'bg-white/60 text-kano-blue-dark border-kano-blue-light/20 hover:border-kano-lavender hover:bg-kano-lavender/20'
                           }`}
                       >
                         {slot.label.split(' - ')[0]} hs
@@ -390,8 +390,8 @@ export default function BookingWidget() {
               type="submit"
               disabled={submitting || !aceptaCondiciones}
               className={`w-full py-3.5 px-6 rounded-xl font-bold text-base shadow-md transition-all duration-200 ${submitting || !aceptaCondiciones
-                  ? 'bg-kano-blue-light/40 text-kano-blue-dark/50 cursor-not-allowed shadow-none'
-                  : 'bg-kano-lavender hover:bg-kano-lavender/80 text-kano-blue-dark hover:shadow-lg'
+                ? 'bg-kano-blue-light/40 text-kano-blue-dark/50 cursor-not-allowed shadow-none'
+                : 'bg-kano-lavender hover:bg-kano-lavender/80 text-kano-blue-dark hover:shadow-lg'
                 }`}
             >
               {submitting ? (
